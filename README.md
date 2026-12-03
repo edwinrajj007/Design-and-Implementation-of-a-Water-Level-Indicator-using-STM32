@@ -207,6 +207,14 @@ Status: HIGH
 <img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/ebdba676-b19d-46af-b631-b0c65ce87a4e" />
 
 
+
+
+
+
+
+
+
+
 ## Working
 
 The potentiometer produces an analog voltage that represents the water level in the tank.
